@@ -1,0 +1,14 @@
+<mjml>
+  <mj-body>
+    <mj-hero mode="fixed-height" height="280px" padding="50px 0">
+      <mj-text>
+        Symmetric
+      </mj-text>
+    </mj-hero>
+    <mj-hero mode="fixed-height" height="280px" padding="40px 0 20px 0">
+      <mj-text>
+        Asymmetric
+      </mj-text>
+    </mj-hero>
+  </mj-body>
+</mjml>
