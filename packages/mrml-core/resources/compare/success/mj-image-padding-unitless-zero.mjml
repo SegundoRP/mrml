@@ -1,0 +1,11 @@
+<mjml>
+  <mj-body>
+    <mj-section>
+      <mj-column>
+        <mj-image padding-top="0" padding-right="0" padding-bottom="0" padding-left="0" src="http://www.online-image-editor.com//styles/2014/images/example_image.png" />
+        <mj-image padding-left="0" src="http://www.online-image-editor.com//styles/2014/images/example_image.png" />
+        <mj-image padding="0 25px" src="http://www.online-image-editor.com//styles/2014/images/example_image.png" />
+      </mj-column>
+    </mj-section>
+  </mj-body>
+</mjml>
