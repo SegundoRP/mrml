@@ -217,4 +217,5 @@ mod tests {
     crate::should_render!(height, "mj-image-height");
     crate::should_render!(href, "mj-image-href");
     crate::should_render!(padding, "mj-image-padding");
+    crate::should_render!(padding_unitless_zero, "mj-image-padding-unitless-zero");
 }

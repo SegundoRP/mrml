@@ -381,6 +381,7 @@ mod tests {
     crate::should_render!(class, "mj-hero-class");
     crate::should_render!(height, "mj-hero-height");
     crate::should_render!(mode, "mj-hero-mode");
+    crate::should_render!(padding_unitless_zero, "mj-hero-padding-unitless-zero");
     crate::should_render!(vertical_align, "mj-hero-vertical-align");
     crate::should_render!(width, "mj-hero-width");
     crate::should_render!(divider, "mj-hero-divider");
